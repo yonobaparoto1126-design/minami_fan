@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>みな民が集う場所</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", sans-serif;
+      background: linear-gradient(135deg, #aee7f8, #f6c1dc);
+      color: #fff;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 80px auto;
+      padding: 40px;
+      background: rgba(0, 0, 0, 0.5);
+      border-radius: 20px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 48px;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    h1 span {
+      color: #4dd0e1;
+    }
+
+    .subtitle {
+      font-size: 18px;
+      opacity: 0.8;
+      margin-bottom: 25px;
+    }
+
+    .sns {
+      margin-bottom: 40px;
+    }
+
+    .sns a {
+      display: inline-block;
+      margin: 10px;
+      padding: 14px 32px;
+      font-size: 16px;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 40px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .sns a:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+    }
+
+    .tiktok { background: linear-gradient(135deg, #000, #333); }
+    .instagram { background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af); }
+    .x { background: linear-gradient(135deg, #000, #1c1c1c); }
+
+    .youtube-btn {
+      display: inline-block;
+      margin-bottom: 40px;
+      padding: 14px 40px;
+      font-size: 18px;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 50px;
+      background: linear-gradient(135deg, #ff0000, #ff5252);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .youtube-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.6);
+    }
+
+    .profile {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      text-align: left;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 25px;
+      border-radius: 15px;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card h2 {
+      margin-top: 0;
+      color: #4dd0e1;
+      font-size: 22px;
+    }
+
+    .card p {
+      line-height: 1.9;
+      font-size: 16px;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 14px;
+      opacity: 0.6;
+    }
+
+    @media (max-width: 700px) {
+      .profile {
+        grid-template-columns: 1fr;
+      }
+      h1 {
+        font-size: 36px;
+      }
+    }
+
+    /* フェードイン初期状態 */
+    .fade {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+
+    /* 表示されたら */
+    .fade.show {
+    opacity: 1;
+    transform: translateY(0);
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>小笠原 <span>みなみ</span></h1>
+    <div class="subtitle">Ogasawara Minami / Creator & Artist</div>
+
+    <a class="youtube-btn" href="https://www.youtube.com/@MINAMI_Channel_" target="_blank">
+      ▶ YouTubeチャンネルを見る
+    </a>
+
+    <div class="sns">
+      <a class="tiktok" href="https://www.tiktok.com/@minami.0819" target="_blank">♪ TikTok</a>
+      <a class="instagram" href="https://www.instagram.com/minami_cream/" target="_blank">📸 Instagram</a>
+      <a class="x" href="https://x.com/_mimi_minami_" target="_blank">𝕏 X</a>
+    </div>
+
+    <div class="profile">
+      <div class="card">
+        <h2>プロフィール</h2>
+        <p>
+          誕生日：2006年8月19日<br>
+          血液型：AB型<br>
+          親しみやすい雰囲気と透明感のある存在感が特徴。<br>
+          ファン一人ひとりを大切にする姿勢が、多くの支持を集めている。
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>活動内容</h2>
+        <p>
+          YouTubeを中心に、Vlog・企画・日常動画を投稿。<br>
+          自然体で飾らない姿が共感を呼び、<br>
+          SNS全体で幅広い世代から支持を受けている。
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>アーティストデビュー</h2>
+        <p>
+          クリエイターとしての活動に加え、<br>
+          アーティストとして音楽の世界にも進出。<br>
+          想いを大切にした歌詞と、やさしく寄り添う歌声が魅力。<br>
+          音楽を通して、より深く想いを届けている。
+        </p>
+      </div>
+
+    <div class="card">
+        <h2>楽曲リスト</h2>
+        <p>
+        ・繋いだ手<br>
+        ・ふたつの心<br>
+        ・ゼロ距離でいよう<br>
+        ・ホワイトクリスマス<br>
+        ・スペシャルサマー<br><br>
+
+        日常の想いや大切な気持ちを、<br>
+        まっすぐな言葉とメロディで表現。<br>
+        聴く人の心にそっと寄り添う楽曲が特徴。
+        </p>
+    </div>
+
+
+      <div class="card">
+        <h2>メッセージ</h2>
+        <p>
+          つないだ想いは、これからも続いていく。<br>
+          画面の向こうにいる一人ひとりへ、<br>
+          そっと背中を押せる存在でありたい。
+        </p>
+      </div>
+    </div>
+
+    <div class="footer">
+      © 2026 Ogasawara Minami Fan Page
+    </div>
+  </div>
+    <script>
+        const targets = document.querySelectorAll('.fade');
+
+        function fadeInOnScroll() {
+        const windowHeight = window.innerHeight;
+
+        targets.forEach(target => {
+            const rect = target.getBoundingClientRect().top;
+
+        if (rect < windowHeight - 100) {
+            target.classList.add('show');
+        }
+    });
+  }
+
+  window.addEventListener('scroll', fadeInOnScroll);
+  window.addEventListener('load', fadeInOnScroll);
+</script>
+
+</body>
+</html>
